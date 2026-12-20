@@ -6,8 +6,22 @@
 
 ## Демо
 
-- GitHub Pages: *(ссылка появится после публикации)*
-- Репозиторий: *(ссылка появится после публикации)*
+Локальный git-репозиторий уже создан в этой папке (ветка `main`).
+
+Публикация на GitHub Pages:
+
+```bash
+gh auth login
+gh repo create social-book --public --source=. --remote=origin --push
+```
+
+После пуша workflow `.github/workflows/pages.yml` соберёт Vite-приложение и задеплоит его на GitHub Pages. В настройках репозитория один раз включите Pages: **Settings → Pages → Source: GitHub Actions**.
+
+Либо Vercel:
+
+```bash
+npx vercel --prod
+```
 
 ## Стек
 
